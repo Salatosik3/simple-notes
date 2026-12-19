@@ -1,0 +1,2 @@
+This is my learning project. I want to implement a relatively good refresh token authorization. Also I'm planning to
+implement like dynamic realtime notes so I also will need to work with web sockets (STOMP)
